@@ -1,0 +1,75 @@
+
+*{
+    font-family: 'poppins',sans serif;
+}
+body{
+    background-color: rgb(86, 166, 241) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+.container{
+    background-repeat: no-repeat;
+    background-color: rgb(38, 155, 218) ;
+    background-size: cover;
+    border-radius: 30px;
+    min-width: 400px;
+    padding: 0 15 0 15px;
+    box-shadow: 0 4px 8px 0 rgb(16, 4, 35);
+
+}
+header{
+    color: aquamarine;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px 0;
+
+
+}
+
+
+.input-container{
+margin: 30px 30px 10px   ;
+}   
+.input-field{
+    display: flex;
+    flex-direction: column;
+    margin: 15px 0 15px 0;
+}
+input{
+    outline: none;
+    padding: 0 10px 0 10px;
+    border: 2px solid rgba(115, 139, 175, 0.35);
+    background: rgba(255,255,255,0.35);
+    height: 38px;
+    box-shadow: 0 1pxs;
+    box-shadow: 0 1px  10px 0 rgba(0,0,0,0);
+    border-radius: 50px;
+    font-size: 16px;
+    color:azure;
+}
+
+i{
+    position-anchor: unset;
+    top: -33;
+    left: 17px;
+    color: aqua;
+}
+.submit{
+    background:transparent;
+    border: 2px solidrgba(255,255,255,0.35);
+    border-radius: 30px;
+    height: 50pxpx;
+    transition: .3s ease-in-out;
+    margin: 46px;
+}
+.submit:hover{
+    color: rgb(11, 7, 14);
+    cursor: pointer;
+
+    background: rgba(255,255,255,0.35);
+
+
+}

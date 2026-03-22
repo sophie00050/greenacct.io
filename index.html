@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Login</title>
+          <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel='stylesheet'>
+        
+        <link rel="stylesheet"  href="main.css">
+        
+        
+
+    </head>
+    <body>
+        <div class="container">
+           <div class="header">   
+                <header>Singup</header>
+                <form action="process_singnup.php" method="POST" novalidate>
+                    <div class="input-container">
+                   <div class="input-field">
+                    <label>username</label>
+                <input type="text" name="username" placeholder="username"reqred>
+                <i class='bx bx-user'></i>
+                     </div>
+            <div class="input-field">
+                <label>email</label>
+                <input type="email" name="email" placeholder="email" required>
+                <i class='bx bx-envelope'></i>
+    
+            <div class="input-field"></div>
+                <label for="password">password</label>
+                <input type="password" name="password" placeholder="password" required>
+             <i class='bx bx-show' id="togglepassword"></i>
+                <div class="input-field">
+                <label for="password_confirmation">repeat password</label>
+                <input type="password" name="password_confirmation" placeholder="repet password" required>
+        
+                <i class="bx bx-lock-keyhole bx-rotate-270 bx-flip-vertical bx-remove-padding" ></i>
+
+                </div>
+            
+                    <input type="submit" class="submit" name="submit" value="Singup" >
+                </div>
+                
+           </form>
+    
+    </body>
+
+
+</html>
